@@ -1,0 +1,11 @@
+tracker_type: bytetrack
+
+# Detection thresholds
+track_high_thresh: 0.50   # high-confidence detections go straight into tracked set
+track_low_thresh:  0.10   # low-confidence detections are matched to existing tracks
+new_track_thresh:  0.60   # minimum confidence to start a brand-new track
+
+# Track management
+track_buffer: 30          # frames to keep a lost track alive (1 sec @ 30 fps)
+match_thresh:  0.80       # IoU threshold for matching detections to tracks
+fuse_score:    True       # combine detection confidence with IoU for matching

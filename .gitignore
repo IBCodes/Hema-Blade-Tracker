@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data and footage (too large or private)
+Images/
+Images_val/
+Videos/
+Raw_videos/
+Pose_videos/
+Iain Videos/
+Example_images/
+Pretrain_data/
+Hit_frames/
+blade_dataset/
+runs/
+blade_detector_runs/
+pose_detector_video V1/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.zip
+
+# Downloaded third-party models (fetch them yourself, see README)
+yolov8n.pt
+yolov8s.pt
+models/*.task
+models/Racket sport model.pt
+models/blade_pretrained.pt
+
+# Local tool state
+.blade_*_state.json
+.blade_*_scores.json
+.blade_labeler_state.json
+hits_log.csv
+kaggle.json
